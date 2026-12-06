@@ -1,0 +1,61 @@
+{
+  "exp_name": "EAV_DAEST_split73_5class",
+  "protocol": {
+    "name": "split73",
+    "train_ratio": 0.7,
+    "val_ratio_of_train": 0.2
+  },
+  "model": "daest",
+  "n_folds_done": 42,
+  "acc_mean": 0.4660714285714286,
+  "acc_std": 0.113164521231966,
+  "macro_f1_mean": 0.44086295733860065,
+  "macro_f1_std": 0.12677461338477097,
+  "balanced_acc_mean": 0.46607142857142847,
+  "balanced_acc_std": 0.113164521231966,
+  "majority_baseline_mean": 0.19999999999999996,
+  "pooled_acc": 0.4660714285714286,
+  "pooled_confusion": [
+    [
+      543,
+      152,
+      55,
+      73,
+      185
+    ],
+    [
+      173,
+      471,
+      117,
+      104,
+      143
+    ],
+    [
+      72,
+      173,
+      393,
+      324,
+      46
+    ],
+    [
+      75,
+      115,
+      130,
+      608,
+      80
+    ],
+    [
+      271,
+      222,
+      65,
+      116,
+      334
+    ]
+  ],
+  "early_stopped_folds": 42,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 1,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 57.95238095238095,
+  "total_wall_hours": 0.6052998195754157
+}

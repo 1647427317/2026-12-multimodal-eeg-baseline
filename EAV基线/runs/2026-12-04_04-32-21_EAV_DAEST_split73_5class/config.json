@@ -1,0 +1,93 @@
+{
+  "exp_name": "EAV_DAEST_split73_5class",
+  "seed": 42,
+  "data": {
+    "cache_dir": "/mnt/czy-data2/EAV基线/cache/eav_v1"
+  },
+  "protocol": {
+    "name": "split73",
+    "train_ratio": 0.7,
+    "val_ratio_of_train": 0.2
+  },
+  "model": {
+    "name": "daest",
+    "n_timeFilters": 16,
+    "timeFilterLen": 24,
+    "n_msFilters": 4,
+    "msFilter_timeLen": 3,
+    "dilation_array": [
+      1,
+      2,
+      5,
+      10
+    ],
+    "seg_att": 12,
+    "activ": "softmax",
+    "temp": 1.0,
+    "has_att": true,
+    "head_hidden": [
+      128,
+      64
+    ],
+    "head_dropout": 0.1
+  },
+  "loss": {
+    "name": "ce",
+    "label_smoothing": 0.0,
+    "class_weight": null
+  },
+  "optim": {
+    "name": "adam",
+    "lr": 0.0007,
+    "weight_decay": 0.00015
+  },
+  "sched": {
+    "name": "none",
+    "factor": 0.5,
+    "patience": 4,
+    "min_lr": 1e-06
+  },
+  "train": {
+    "batch_size": 32,
+    "max_epochs": 600,
+    "min_epochs": 150,
+    "early_stop": {
+      "monitor": "val_acc",
+      "patience": 10,
+      "min_delta": 0.005
+    },
+    "eval_train_pass": true,
+    "log_test_curve": true,
+    "grad_clip": null,
+    "underfit_skill_threshold": 0.4
+  },
+  "parallel": {
+    "gpu_ids": [
+      0,
+      1
+    ],
+    "max_procs_per_gpu": 4,
+    "gpu_mem_limit": 0.85,
+    "ram_limit": 0.8,
+    "settle_seconds": 5,
+    "warmup_seconds": 40,
+    "est_gpu_mem_gb": 2.2,
+    "est_ram_gb": 3.5,
+    "cpu_threads": 2,
+    "max_retries": 2,
+    "poll_seconds": 5,
+    "lock_path": "/mnt/czy-data2/.eegbase_admission.lock"
+  },
+  "out": {
+    "runs_dir": "runs"
+  },
+  "resume_run_dir": null,
+  "debug": {
+    "enabled": false,
+    "folds": [
+      0,
+      1
+    ],
+    "max_epochs": 3
+  }
+}

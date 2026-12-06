@@ -1,0 +1,61 @@
+{
+  "exp_name": "EAV_EEGNet_split73_5class",
+  "protocol": {
+    "name": "split73",
+    "train_ratio": 0.7,
+    "val_ratio_of_train": 0.2
+  },
+  "model": "eegnet",
+  "n_folds_done": 42,
+  "acc_mean": 0.4533730158730159,
+  "acc_std": 0.1421150189237253,
+  "macro_f1_mean": 0.4263918609756247,
+  "macro_f1_std": 0.1423162273523688,
+  "balanced_acc_mean": 0.4533730158730159,
+  "balanced_acc_std": 0.14211501892372527,
+  "majority_baseline_mean": 0.19999999999999996,
+  "pooled_acc": 0.45337301587301587,
+  "pooled_confusion": [
+    [
+      511,
+      147,
+      72,
+      86,
+      192
+    ],
+    [
+      162,
+      442,
+      128,
+      116,
+      160
+    ],
+    [
+      74,
+      192,
+      403,
+      258,
+      81
+    ],
+    [
+      88,
+      72,
+      129,
+      631,
+      88
+    ],
+    [
+      287,
+      204,
+      81,
+      138,
+      298
+    ]
+  ],
+  "early_stopped_folds": 42,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 0,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 119.21428571428571,
+  "total_wall_hours": 0.22940332816706763
+}

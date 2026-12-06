@@ -1,0 +1,45 @@
+[05:46:16] fold 23 split73_sub24: train 220 val 60 test 120 | train classes [44, 44, 44, 44, 44] val [12, 12, 12, 12, 12] test [24, 24, 24, 24, 24] | device cuda:0
+[05:46:16] model daest params=134,805
+[05:46:17] ep   1 lr 7.00e-04 | train(run) loss 1.6103 acc 0.200 | train(eval) acc 0.200 | val acc 0.200 f1 0.067 | test acc 0.200 | best 0.200@1 bad 0 *
+[05:46:18] ep   5 lr 7.00e-04 | train(run) loss 1.5785 acc 0.400 | train(eval) acc 0.205 | val acc 0.200 f1 0.067 | test acc 0.200 | best 0.200@1 bad 4 
+[05:46:18] ep   7 lr 7.00e-04 | train(run) loss 1.5088 acc 0.464 | train(eval) acc 0.259 | val acc 0.217 f1 0.097 | test acc 0.225 | best 0.217@7 bad 0 *
+[05:46:19] ep  10 lr 7.00e-04 | train(run) loss 1.1635 acc 0.518 | train(eval) acc 0.436 | val acc 0.217 f1 0.206 | test acc 0.333 | best 0.217@7 bad 3 
+[05:46:19] ep  11 lr 7.00e-04 | train(run) loss 1.0368 acc 0.582 | train(eval) acc 0.491 | val acc 0.283 f1 0.240 | test acc 0.367 | best 0.283@11 bad 0 *
+[05:46:19] ep  12 lr 7.00e-04 | train(run) loss 0.9888 acc 0.586 | train(eval) acc 0.636 | val acc 0.350 f1 0.352 | test acc 0.433 | best 0.350@12 bad 0 *
+[05:46:19] ep  14 lr 7.00e-04 | train(run) loss 0.8420 acc 0.664 | train(eval) acc 0.750 | val acc 0.367 f1 0.340 | test acc 0.492 | best 0.367@14 bad 0 *
+[05:46:20] ep  15 lr 7.00e-04 | train(run) loss 0.7728 acc 0.677 | train(eval) acc 0.791 | val acc 0.333 f1 0.311 | test acc 0.533 | best 0.367@14 bad 1 
+[05:46:20] ep  20 lr 7.00e-04 | train(run) loss 0.3966 acc 0.868 | train(eval) acc 0.777 | val acc 0.333 f1 0.265 | test acc 0.483 | best 0.367@14 bad 6 
+[05:46:21] ep  23 lr 7.00e-04 | train(run) loss 0.1967 acc 0.945 | train(eval) acc 0.973 | val acc 0.383 f1 0.364 | test acc 0.525 | best 0.383@23 bad 0 *
+[05:46:21] ep  25 lr 7.00e-04 | train(run) loss 0.1625 acc 0.950 | train(eval) acc 0.977 | val acc 0.367 f1 0.367 | test acc 0.492 | best 0.383@23 bad 2 
+[05:46:21] ep  26 lr 7.00e-04 | train(run) loss 0.0815 acc 0.986 | train(eval) acc 0.977 | val acc 0.400 f1 0.391 | test acc 0.467 | best 0.400@26 bad 0 *
+[05:46:22] ep  30 lr 7.00e-04 | train(run) loss 0.0440 acc 1.000 | train(eval) acc 0.995 | val acc 0.417 f1 0.402 | test acc 0.483 | best 0.417@30 bad 0 *
+[05:46:23] ep  35 lr 7.00e-04 | train(run) loss 0.0124 acc 1.000 | train(eval) acc 1.000 | val acc 0.400 f1 0.391 | test acc 0.492 | best 0.417@30 bad 5 
+[05:46:23] ep  36 lr 7.00e-04 | train(run) loss 0.0096 acc 1.000 | train(eval) acc 1.000 | val acc 0.433 f1 0.429 | test acc 0.475 | best 0.433@36 bad 0 *
+[05:46:23] ep  37 lr 7.00e-04 | train(run) loss 0.0178 acc 1.000 | train(eval) acc 1.000 | val acc 0.450 f1 0.443 | test acc 0.475 | best 0.450@37 bad 0 *
+[05:46:24] ep  40 lr 7.00e-04 | train(run) loss 0.0061 acc 1.000 | train(eval) acc 0.955 | val acc 0.383 f1 0.374 | test acc 0.425 | best 0.450@37 bad 3 
+[05:46:25] ep  45 lr 7.00e-04 | train(run) loss 0.0039 acc 1.000 | train(eval) acc 1.000 | val acc 0.400 f1 0.373 | test acc 0.500 | best 0.450@37 bad 8 
+[05:46:26] ep  50 lr 7.00e-04 | train(run) loss 0.0087 acc 1.000 | train(eval) acc 1.000 | val acc 0.450 f1 0.433 | test acc 0.508 | best 0.450@37 bad 13 
+[05:46:27] ep  55 lr 7.00e-04 | train(run) loss 0.0029 acc 1.000 | train(eval) acc 1.000 | val acc 0.433 f1 0.422 | test acc 0.500 | best 0.450@37 bad 18 
+[05:46:28] ep  60 lr 7.00e-04 | train(run) loss 0.0024 acc 1.000 | train(eval) acc 1.000 | val acc 0.467 f1 0.456 | test acc 0.475 | best 0.467@60 bad 0 *
+[05:46:28] ep  64 lr 7.00e-04 | train(run) loss 0.0019 acc 1.000 | train(eval) acc 1.000 | val acc 0.483 f1 0.466 | test acc 0.492 | best 0.483@64 bad 0 *
+[05:46:29] ep  65 lr 7.00e-04 | train(run) loss 0.0017 acc 1.000 | train(eval) acc 1.000 | val acc 0.483 f1 0.466 | test acc 0.508 | best 0.483@64 bad 1 
+[05:46:29] ep  70 lr 7.00e-04 | train(run) loss 0.0019 acc 1.000 | train(eval) acc 1.000 | val acc 0.433 f1 0.420 | test acc 0.475 | best 0.483@64 bad 6 
+[05:46:30] ep  75 lr 7.00e-04 | train(run) loss 0.0021 acc 1.000 | train(eval) acc 1.000 | val acc 0.483 f1 0.464 | test acc 0.525 | best 0.483@64 bad 11 
+[05:46:31] ep  80 lr 7.00e-04 | train(run) loss 0.0052 acc 1.000 | train(eval) acc 1.000 | val acc 0.400 f1 0.378 | test acc 0.517 | best 0.483@64 bad 16 
+[05:46:32] ep  85 lr 7.00e-04 | train(run) loss 0.0010 acc 1.000 | train(eval) acc 1.000 | val acc 0.383 f1 0.345 | test acc 0.483 | best 0.483@64 bad 21 
+[05:46:33] ep  90 lr 7.00e-04 | train(run) loss 0.0023 acc 1.000 | train(eval) acc 1.000 | val acc 0.367 f1 0.342 | test acc 0.517 | best 0.483@64 bad 26 
+[05:46:34] ep  95 lr 7.00e-04 | train(run) loss 0.0021 acc 1.000 | train(eval) acc 0.791 | val acc 0.317 f1 0.264 | test acc 0.383 | best 0.483@64 bad 31 
+[05:46:35] ep 100 lr 7.00e-04 | train(run) loss 0.0041 acc 1.000 | train(eval) acc 1.000 | val acc 0.383 f1 0.378 | test acc 0.508 | best 0.483@64 bad 36 
+[05:46:36] ep 105 lr 7.00e-04 | train(run) loss 0.0086 acc 1.000 | train(eval) acc 0.923 | val acc 0.417 f1 0.407 | test acc 0.383 | best 0.483@64 bad 41 
+[05:46:37] ep 110 lr 7.00e-04 | train(run) loss 0.0072 acc 1.000 | train(eval) acc 0.977 | val acc 0.400 f1 0.381 | test acc 0.475 | best 0.483@64 bad 46 
+[05:46:38] ep 115 lr 7.00e-04 | train(run) loss 0.0096 acc 0.995 | train(eval) acc 0.959 | val acc 0.367 f1 0.335 | test acc 0.467 | best 0.483@64 bad 51 
+[05:46:39] ep 120 lr 7.00e-04 | train(run) loss 0.0036 acc 1.000 | train(eval) acc 0.936 | val acc 0.367 f1 0.340 | test acc 0.425 | best 0.483@64 bad 56 
+[05:46:39] ep 123 lr 7.00e-04 | train(run) loss 0.0032 acc 1.000 | train(eval) acc 1.000 | val acc 0.500 f1 0.466 | test acc 0.508 | best 0.500@123 bad 0 *
+[05:46:40] ep 125 lr 7.00e-04 | train(run) loss 0.0107 acc 0.995 | train(eval) acc 1.000 | val acc 0.433 f1 0.398 | test acc 0.458 | best 0.500@123 bad 2 
+[05:46:40] ep 130 lr 7.00e-04 | train(run) loss 0.0046 acc 1.000 | train(eval) acc 1.000 | val acc 0.450 f1 0.423 | test acc 0.500 | best 0.500@123 bad 7 
+[05:46:41] ep 135 lr 7.00e-04 | train(run) loss 0.0035 acc 1.000 | train(eval) acc 0.945 | val acc 0.383 f1 0.321 | test acc 0.467 | best 0.500@123 bad 12 
+[05:46:42] ep 140 lr 7.00e-04 | train(run) loss 0.0017 acc 1.000 | train(eval) acc 1.000 | val acc 0.417 f1 0.396 | test acc 0.483 | best 0.500@123 bad 17 
+[05:46:43] ep 145 lr 7.00e-04 | train(run) loss 0.0005 acc 1.000 | train(eval) acc 1.000 | val acc 0.433 f1 0.400 | test acc 0.508 | best 0.500@123 bad 22 
+[05:46:44] ep 150 lr 7.00e-04 | train(run) loss 0.0022 acc 1.000 | train(eval) acc 1.000 | val acc 0.433 f1 0.413 | test acc 0.500 | best 0.500@123 bad 27 
+[05:46:44] EARLY STOP at epoch 150: no val_acc improvement > 0.005 for 10 epochs (best 0.5000 @ 123)
+[05:46:46] DONE split73_sub24: test acc 0.5083 macroF1 0.4678 bacc 0.5083 (majority 0.200) best_epoch 123 stop early_stop@150 wall 29s

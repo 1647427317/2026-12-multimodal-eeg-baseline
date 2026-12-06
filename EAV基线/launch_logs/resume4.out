@@ -1,0 +1,10 @@
+[07:50:03] RESUME run /mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-09_EAV_DAEST_LOSO_5class
+[07:50:03] experiment EAV_DAEST_LOSO_5class: 42 folds, 40 already done, 2 to run; run_dir=/mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-09_EAV_DAEST_LOSO_5class
+[07:50:03] dataset windows valid=16800, classes=['Neutral', 'Sadness', 'Anger', 'Happiness', 'Calmness']
+[07:50:09] launched fold 40 (loso_sub41) on gpu0 | gpu0 projected 0.09, ram projected 0.13, est 2253MB/3.5GB | after settle: gpu0=9%/util0% gpu1=4%/util17% | RAM 9% | workers 1
+[07:50:15] launched fold 41 (loso_sub42) on gpu1 | gpu1 projected 0.13, ram projected 0.17, est 2253MB/3.5GB | after settle: gpu0=12%/util100% gpu1=13%/util99% | RAM 10% | workers 2
+[07:55:07] fold 40 (loso_sub41) finished OK on gpu0
+[07:55:53] fold 41 (loso_sub42) finished OK on gpu1
+[07:55:59] all folds processed in 5.9 min; failed=[]
+[07:56:00] aggregated 42 folds: acc 0.3930 ± 0.0774, F1 0.3425, early-stopped 42/42
+[07:56:00] RESULT EAV_DAEST_LOSO_5class: acc 0.3930 ± 0.0774 | macroF1 0.3425 | early-stopped 42/42 | report: /mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-09_EAV_DAEST_LOSO_5class/report.md

@@ -1,0 +1,61 @@
+{
+  "exp_name": "EAV_EEGNet_LOSO_5class",
+  "protocol": {
+    "name": "loso",
+    "val_subjects": 4
+  },
+  "model": "eegnet",
+  "n_folds_done": 42,
+  "acc_mean": 0.3654166666666666,
+  "acc_std": 0.08119705905002954,
+  "macro_f1_mean": 0.31465793285404137,
+  "macro_f1_std": 0.09367937666433268,
+  "balanced_acc_mean": 0.36541666666666667,
+  "balanced_acc_std": 0.08119705905002952,
+  "majority_baseline_mean": 0.19999999999999996,
+  "pooled_acc": 0.36541666666666667,
+  "pooled_confusion": [
+    [
+      1569,
+      404,
+      464,
+      357,
+      566
+    ],
+    [
+      901,
+      611,
+      727,
+      544,
+      577
+    ],
+    [
+      443,
+      325,
+      1402,
+      897,
+      293
+    ],
+    [
+      157,
+      220,
+      850,
+      1806,
+      327
+    ],
+    [
+      1045,
+      491,
+      480,
+      593,
+      751
+    ]
+  ],
+  "early_stopped_folds": 42,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 40,
+  "underfit_bacc_folds": 42,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 28.476190476190474,
+  "total_wall_hours": 2.049236755437321
+}

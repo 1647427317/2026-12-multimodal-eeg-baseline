@@ -1,0 +1,61 @@
+{
+  "exp_name": "EAV_DAEST_LOSO_5class",
+  "protocol": {
+    "name": "loso",
+    "val_subjects": 4
+  },
+  "model": "daest",
+  "n_folds_done": 42,
+  "acc_mean": 0.39303571428571427,
+  "acc_std": 0.07738984247154167,
+  "macro_f1_mean": 0.34250974651457833,
+  "macro_f1_std": 0.09113813523032979,
+  "balanced_acc_mean": 0.39303571428571427,
+  "balanced_acc_std": 0.07738984247154168,
+  "majority_baseline_mean": 0.19999999999999996,
+  "pooled_acc": 0.39303571428571427,
+  "pooled_confusion": [
+    [
+      1497,
+      649,
+      433,
+      255,
+      526
+    ],
+    [
+      724,
+      1090,
+      618,
+      418,
+      510
+    ],
+    [
+      395,
+      478,
+      1541,
+      715,
+      231
+    ],
+    [
+      216,
+      307,
+      818,
+      1671,
+      348
+    ],
+    [
+      902,
+      799,
+      426,
+      429,
+      804
+    ]
+  ],
+  "early_stopped_folds": 42,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 4,
+  "underfit_bacc_folds": 17,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 17.738095238095237,
+  "total_wall_hours": 10.839537978834576
+}

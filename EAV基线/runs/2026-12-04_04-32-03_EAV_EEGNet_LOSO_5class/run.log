@@ -1,0 +1,96 @@
+[04:32:05] experiment EAV_EEGNet_LOSO_5class: 42 folds, 0 already done, 42 to run; run_dir=/mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class
+[04:32:05] dataset windows valid=16800, classes=['Neutral', 'Sadness', 'Anger', 'Happiness', 'Calmness']
+[04:33:16] launched fold 0 (loso_sub01) on gpu0 | gpu0 projected 0.33, ram projected 0.37, est 2253MB/3.5GB | after settle: gpu0=15%/util90% gpu1=41%/util100% | RAM 19% | workers 7
+[04:33:37] launched fold 1 (loso_sub02) on gpu0 | gpu0 projected 0.76, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=27%/util100% gpu1=41%/util100% | RAM 19% | workers 7
+[04:33:50] launched fold 2 (loso_sub03) on gpu1 | gpu1 projected 0.60, ram projected 0.29, est 5996MB/3.5GB | after settle: gpu0=38%/util100% gpu1=42%/util100% | RAM 19% | workers 7
+[04:35:46] fold 0 (loso_sub01) finished OK on gpu0
+[04:36:23] fold 1 (loso_sub02) finished OK on gpu0
+[04:37:24] fold 2 (loso_sub03) finished OK on gpu1
+[04:38:41] launched fold 3 (loso_sub04) on gpu1 | gpu1 projected 0.65, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=69%/util100% gpu1=47%/util100% | RAM 20% | workers 8
+[04:41:46] fold 3 (loso_sub04) finished OK on gpu1
+[04:47:56] launched fold 4 (loso_sub05) on gpu1 | gpu1 projected 0.60, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=51%/util100% gpu1=37%/util100% | RAM 17% | workers 6
+[04:51:25] fold 4 (loso_sub05) finished OK on gpu1
+[04:55:31] launched fold 5 (loso_sub06) on gpu0 | gpu0 projected 0.83, ram projected 0.32, est 5996MB/3.5GB | after settle: gpu0=55%/util100% gpu1=56%/util100% | RAM 20% | workers 8
+[04:59:14] fold 5 (loso_sub06) finished OK on gpu0
+[05:03:38] launched fold 6 (loso_sub07) on gpu0 | gpu0 projected 0.72, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=49%/util100% gpu1=53%/util100% | RAM 19% | workers 7
+[05:07:22] launched fold 7 (loso_sub08) on gpu0 | gpu0 projected 0.76, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=57%/util100% gpu1=62%/util100% | RAM 20% | workers 8
+[05:07:35] fold 6 (loso_sub07) finished OK on gpu0
+[05:10:25] fold 7 (loso_sub08) finished OK on gpu0
+[05:12:17] launched fold 8 (loso_sub09) on gpu0 | gpu0 projected 0.43, ram projected 0.41, est 2686MB/3.5GB | after settle: gpu0=24%/util100% gpu1=13%/util83% | RAM 17% | workers 6
+[05:12:40] launched fold 9 (loso_sub10) on gpu0 | gpu0 projected 0.32, ram projected 0.29, est 2686MB/3.5GB | after settle: gpu0=25%/util100% gpu1=11%/util98% | RAM 19% | workers 5
+[05:14:51] fold 8 (loso_sub09) finished OK on gpu0
+[05:15:16] fold 9 (loso_sub10) finished OK on gpu0
+[05:17:55] launched fold 10 (loso_sub11) on gpu0 | gpu0 projected 0.77, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=58%/util100% gpu1=45%/util100% | RAM 20% | workers 8
+[05:21:54] fold 10 (loso_sub11) finished OK on gpu0
+[05:23:34] launched fold 11 (loso_sub12) on gpu1 | gpu1 projected 0.65, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=73%/util100% gpu1=42%/util100% | RAM 20% | workers 8
+[05:26:39] fold 11 (loso_sub12) finished OK on gpu1
+[05:35:55] launched fold 12 (loso_sub13) on gpu1 | gpu1 projected 0.65, ram projected 0.22, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=47%/util100% | RAM 18% | workers 7
+[05:37:28] launched fold 13 (loso_sub14) on gpu1 | gpu1 projected 0.66, ram projected 0.23, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=45%/util100% | RAM 19% | workers 7
+[05:39:05] fold 12 (loso_sub13) finished OK on gpu1
+[05:40:11] launched fold 14 (loso_sub15) on gpu1 | gpu1 projected 0.64, ram projected 0.22, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=46%/util100% | RAM 18% | workers 7
+[05:40:50] fold 13 (loso_sub14) finished OK on gpu1
+[05:41:29] launched fold 15 (loso_sub16) on gpu1 | gpu1 projected 0.67, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=34%/util100% | RAM 18% | workers 7
+[05:43:19] fold 14 (loso_sub15) finished OK on gpu1
+[05:43:43] launched fold 16 (loso_sub17) on gpu1 | gpu1 projected 0.47, ram projected 0.23, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=30%/util100% | RAM 19% | workers 7
+[05:44:08] launched fold 17 (loso_sub18) on gpu1 | gpu1 projected 0.63, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=30%/util100% | RAM 19% | workers 7
+[05:44:08] fold 15 (loso_sub16) finished OK on gpu1
+[05:45:32] launched fold 18 (loso_sub19) on gpu1 | gpu1 projected 0.46, ram projected 0.23, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=28%/util100% | RAM 19% | workers 7
+[05:45:59] fold 16 (loso_sub17) finished OK on gpu1
+[05:46:18] fold 17 (loso_sub18) finished OK on gpu1
+[05:47:34] fold 18 (loso_sub19) finished OK on gpu1
+[05:49:15] launched fold 19 (loso_sub20) on gpu1 | gpu1 projected 0.48, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=69%/util100% gpu1=31%/util100% | RAM 20% | workers 8
+[05:52:55] launched fold 20 (loso_sub21) on gpu1 | gpu1 projected 0.62, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=73%/util100% gpu1=35%/util100% | RAM 21% | workers 8
+[05:52:55] fold 19 (loso_sub20) finished OK on gpu1
+[05:53:54] launched fold 21 (loso_sub22) on gpu1 | gpu1 projected 0.57, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=73%/util100% gpu1=30%/util100% | RAM 21% | workers 8
+[05:55:41] fold 20 (loso_sub21) finished OK on gpu1
+[05:56:14] launched fold 22 (loso_sub23) on gpu0 | gpu0 projected 0.77, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=58%/util100% gpu1=66%/util100% | RAM 19% | workers 7
+[05:56:31] fold 21 (loso_sub22) finished OK on gpu1
+[05:58:07] launched fold 23 (loso_sub24) on gpu1 | gpu1 projected 0.72, ram projected 0.29, est 5996MB/3.5GB | after settle: gpu0=54%/util100% gpu1=54%/util100% | RAM 21% | workers 8
+[05:59:42] fold 22 (loso_sub23) finished OK on gpu0
+[06:01:19] fold 23 (loso_sub24) finished OK on gpu1
+[06:01:28] launched fold 24 (loso_sub25) on gpu0 | gpu0 projected 0.79, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=61%/util100% gpu1=52%/util100% | RAM 20% | workers 8
+[06:05:41] fold 24 (loso_sub25) finished OK on gpu0
+[06:06:03] launched fold 25 (loso_sub26) on gpu0 | gpu0 projected 0.83, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=43%/util100% gpu1=57%/util100% | RAM 20% | workers 8
+[06:09:52] fold 25 (loso_sub26) finished OK on gpu0
+[06:12:36] launched fold 26 (loso_sub27) on gpu1 | gpu1 projected 0.68, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=46%/util100% gpu1=31%/util100% | RAM 21% | workers 8
+[06:15:34] fold 26 (loso_sub27) finished OK on gpu1
+[06:18:31] launched fold 27 (loso_sub28) on gpu0 | gpu0 projected 0.63, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=35%/util100% gpu1=62%/util100% | RAM 20% | workers 8
+[06:22:11] fold 27 (loso_sub28) finished OK on gpu0
+[06:32:28] launched fold 28 (loso_sub29) on gpu1 | gpu1 projected 0.73, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=7%/util39% | RAM 16% | workers 5
+[06:32:33] launched fold 29 (loso_sub30) on gpu1 | gpu1 projected 0.44, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=15%/util93% | RAM 17% | workers 6
+[06:34:11] fold 28 (loso_sub29) finished OK on gpu1
+[06:34:44] fold 29 (loso_sub30) finished OK on gpu1
+[06:35:38] launched fold 30 (loso_sub31) on gpu1 | gpu1 projected 0.80, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=45%/util100% | RAM 20% | workers 8
+[06:39:10] fold 30 (loso_sub31) finished OK on gpu1
+[06:40:29] launched fold 31 (loso_sub32) on gpu1 | gpu1 projected 0.84, ram projected 0.26, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=58%/util100% | RAM 20% | workers 8
+[06:42:04] launched fold 32 (loso_sub33) on gpu1 | gpu1 projected 0.75, ram projected 0.26, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=57%/util100% | RAM 21% | workers 8
+[06:44:13] fold 31 (loso_sub32) finished OK on gpu1
+[06:45:34] fold 32 (loso_sub33) finished OK on gpu1
+[06:45:45] launched fold 33 (loso_sub34) on gpu1 | gpu1 projected 0.75, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=57%/util100% | RAM 20% | workers 8
+[06:47:27] launched fold 34 (loso_sub35) on gpu1 | gpu1 projected 0.79, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=57%/util100% | RAM 20% | workers 8
+[06:48:49] fold 33 (loso_sub34) finished OK on gpu1
+[06:50:19] fold 34 (loso_sub35) finished OK on gpu1
+[06:50:40] launched fold 35 (loso_sub36) on gpu0 | gpu0 projected 0.83, ram projected 0.37, est 5996MB/3.5GB | after settle: gpu0=26%/util100% gpu1=45%/util100% | RAM 20% | workers 8
+[06:54:23] fold 35 (loso_sub36) finished OK on gpu0
+[07:12:56] RESUME run /mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class
+[07:12:56] experiment EAV_EEGNet_LOSO_5class: 42 folds, 36 already done, 6 to run; run_dir=/mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class
+[07:12:56] dataset windows valid=16800, classes=['Neutral', 'Sadness', 'Anger', 'Happiness', 'Calmness']
+[07:13:08] launched fold 36 (loso_sub37) on gpu0 | gpu0 projected 0.39, ram projected 0.21, est 5996MB/3.5GB | after settle: gpu0=17%/util21% gpu1=45%/util100% | RAM 17% | workers 7
+[07:13:13] launched fold 37 (loso_sub38) on gpu0 | gpu0 projected 0.28, ram projected 0.23, est 2253MB/3.5GB | after settle: gpu0=20%/util96% gpu1=45%/util100% | RAM 17% | workers 7
+[07:13:27] launched fold 38 (loso_sub39) on gpu0 | gpu0 projected 0.42, ram projected 0.30, est 2253MB/3.5GB | after settle: gpu0=29%/util100% gpu1=45%/util100% | RAM 18% | workers 8
+[07:15:17] launched fold 39 (loso_sub40) on gpu1 | gpu1 projected 0.50, ram projected 0.22, est 2383MB/3.5GB | after settle: gpu0=47%/util100% gpu1=47%/util100% | RAM 18% | workers 8
+[07:15:34] fold 36 (loso_sub37) finished OK on gpu0
+[07:15:43] launched fold 40 (loso_sub41) on gpu0 | gpu0 projected 0.49, ram projected 0.28, est 2383MB/3.5GB | after settle: gpu0=41%/util100% gpu1=49%/util100% | RAM 18% | workers 8
+[07:15:43] fold 37 (loso_sub38) finished OK on gpu0
+[07:16:31] RESUME run /mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class
+[07:16:31] experiment EAV_EEGNet_LOSO_5class: 42 folds, 39 already done, 3 to run; run_dir=/mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class
+[07:16:31] dataset windows valid=16800, classes=['Neutral', 'Sadness', 'Anger', 'Happiness', 'Calmness']
+[07:16:31] fold 39 is already running in an orphaned worker -> attach and wait
+[07:16:32] fold 40 is already running in an orphaned worker -> attach and wait
+[07:16:37] launched fold 41 (loso_sub42) on gpu1 | gpu1 projected 0.38, ram projected 0.34, est 2383MB/3.5GB | after settle: gpu0=40%/util100% gpu1=25%/util100% | RAM 18% | workers 8
+[07:17:30] fold 39 (loso_sub40) finished OK (orphaned worker)
+[07:18:01] fold 40 (loso_sub41) finished OK (orphaned worker)
+[07:18:21] fold 41 (loso_sub42) finished OK on gpu1
+[07:18:27] all folds processed in 1.9 min; failed=[]
+[07:18:28] aggregated 42 folds: acc 0.3654 ± 0.0812, F1 0.3147, early-stopped 42/42
+[07:18:28] RESULT EAV_EEGNet_LOSO_5class: acc 0.3654 ± 0.0812 | macroF1 0.3147 | early-stopped 42/42 | report: /mnt/czy-data2/EAV基线/runs/2026-12-04_04-32-03_EAV_EEGNet_LOSO_5class/report.md
