@@ -1,0 +1,6 @@
+[05:31:55] fold 0 loso_sub01: train 12096 val 1344 test 448 | train classes [5152, 6944] val [476, 868] test [224, 224] | device cuda:0
+[05:31:56] model eegnet params=2,242
+[05:32:05] ep   1 lr 1.00e-03 | train(run) loss 0.6791 acc 0.570 | train(eval) acc 0.605 | val acc 0.586 f1 0.421 | test acc 0.453 | best 0.586@1 bad 0 *
+[05:32:06] ep   2 lr 1.00e-03 | train(run) loss 0.6440 acc 0.621 | train(eval) acc 0.647 | val acc 0.647 f1 0.426 | test acc 0.500 | best 0.647@2 bad 0 *
+[05:32:08] reached max_epochs=3 without early stop (best 0.6466 @ 2) -> may be under-trained
+[05:32:10] DONE loso_sub01: test acc 0.5000 macroF1 0.3449 bacc 0.5000 (majority 0.500) best_epoch 2 stop max_epochs@3 wall 23s

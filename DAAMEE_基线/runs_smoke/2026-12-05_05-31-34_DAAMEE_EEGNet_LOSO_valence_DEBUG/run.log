@@ -1,0 +1,9 @@
+[05:31:43] experiment DAAMEE_EEGNet_LOSO_valence_DEBUG: 31 folds, 0 already done, 2 to run; run_dir=/mnt/czy-data2/DAAMEE_基线/runs_smoke/2026-12-05_05-31-34_DAAMEE_EEGNet_LOSO_valence_DEBUG
+[05:31:43] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[05:31:48] launched fold 0 (loso_sub01) on gpu1 | gpu1 projected 0.10, ram projected 0.34, est 1843MB/3.5GB | after settle: gpu0=8%/util14% gpu1=5%/util22% | RAM 29% | workers 1
+[05:31:54] launched fold 1 (loso_sub02) on gpu0 | gpu0 projected 0.15, ram projected 0.39, est 1843MB/3.5GB | after settle: gpu0=11%/util19% gpu1=5%/util22% | RAM 30% | workers 2
+[05:32:15] fold 0 (loso_sub01) finished OK on gpu1
+[05:32:15] fold 1 (loso_sub02) finished OK on gpu0
+[05:32:20] all folds processed in 0.6 min; failed=[]
+[05:32:22] aggregated 2 folds: acc 0.7377 ± 0.3362, F1 0.6662, early-stopped 0/2
+[05:32:22] RESULT DAAMEE_EEGNet_LOSO_valence_DEBUG: acc 0.7377 ± 0.3362 | macroF1 0.6662 | early-stopped 0/2 | report: /mnt/czy-data2/DAAMEE_基线/runs_smoke/2026-12-05_05-31-34_DAAMEE_EEGNet_LOSO_valence_DEBUG/report.md

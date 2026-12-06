@@ -1,0 +1,33 @@
+{
+  "exp_name": "DAAMEE_DAEST_LOSO_valence",
+  "protocol": {
+    "name": "loso",
+    "val_subjects": 3
+  },
+  "model": "daest",
+  "n_folds_done": 31,
+  "acc_mean": 0.5543634792626728,
+  "acc_std": 0.15713350172018814,
+  "macro_f1_mean": 0.4983249571023073,
+  "macro_f1_std": 0.1722086901392388,
+  "balanced_acc_mean": 0.5504832133432361,
+  "balanced_acc_std": 0.12289949718687623,
+  "majority_baseline_mean": 0.6774193548387096,
+  "pooled_acc": 0.5543634792626728,
+  "pooled_confusion": [
+    [
+      1857,
+      3911
+    ],
+    [
+      2278,
+      5842
+    ]
+  ],
+  "early_stopped_folds": 31,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 14,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 15.774193548387096,
+  "total_wall_hours": 3.4932659143209457
+}

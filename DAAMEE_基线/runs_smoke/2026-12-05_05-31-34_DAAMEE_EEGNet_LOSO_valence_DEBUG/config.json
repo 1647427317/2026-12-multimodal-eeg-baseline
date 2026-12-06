@@ -1,0 +1,84 @@
+{
+  "exp_name": "DAAMEE_EEGNet_LOSO_valence_DEBUG",
+  "seed": 42,
+  "data": {
+    "cache_dir": "/mnt/czy-data2/DAAMEE_基线/cache/daamee_scalp_v1",
+    "label": "valence",
+    "label_threshold": 5.0,
+    "include_practice": true
+  },
+  "protocol": {
+    "name": "loso",
+    "val_subjects": 3
+  },
+  "model": {
+    "name": "eegnet",
+    "F1": 8,
+    "D": 2,
+    "F2": 16,
+    "kernel_length": 100,
+    "sep_kernel": 25,
+    "pool1": 4,
+    "pool2": 8,
+    "dropout": 0.5
+  },
+  "loss": {
+    "name": "ce",
+    "label_smoothing": 0.0,
+    "class_weight": null
+  },
+  "optim": {
+    "name": "adam",
+    "lr": 0.001,
+    "weight_decay": 0.0
+  },
+  "sched": {
+    "name": "none",
+    "factor": 0.5,
+    "patience": 4,
+    "min_lr": 1e-06
+  },
+  "train": {
+    "batch_size": 64,
+    "max_epochs": 3,
+    "min_epochs": 0,
+    "early_stop": {
+      "monitor": "val_acc",
+      "patience": 10,
+      "min_delta": 0.005
+    },
+    "eval_train_pass": true,
+    "log_test_curve": true,
+    "grad_clip": null,
+    "underfit_skill_threshold": 0.4
+  },
+  "parallel": {
+    "gpu_ids": [
+      0,
+      1
+    ],
+    "max_procs_per_gpu": 1,
+    "gpu_mem_limit": 0.85,
+    "ram_limit": 0.8,
+    "settle_seconds": 5,
+    "warmup_seconds": 40,
+    "est_gpu_mem_gb": 1.8,
+    "est_ram_gb": 3.5,
+    "cpu_threads": 2,
+    "max_retries": 2,
+    "poll_seconds": 5,
+    "lock_path": "/mnt/czy-data2/.eegbase_admission.lock"
+  },
+  "out": {
+    "runs_dir": "runs_smoke"
+  },
+  "resume_run_dir": null,
+  "debug": {
+    "enabled": true,
+    "folds": [
+      0,
+      1
+    ],
+    "max_epochs": 3
+  }
+}

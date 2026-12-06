@@ -1,0 +1,67 @@
+[04:31:53] experiment DAAMEE_EEGNet_split73_valence: 31 folds, 0 already done, 31 to run; run_dir=/mnt/czy-data2/DAAMEE_基线/runs/2026-12-04_04-31-51_DAAMEE_EEGNet_split73_valence
+[04:31:53] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[04:32:16] launched fold 0 (split73_sub01) on gpu1 | gpu1 projected 0.26, ram projected 0.37, est 1843MB/3.5GB | after settle: gpu0=15%/util99% gpu1=17%/util99% | RAM 18% | workers 6
+[04:32:22] launched fold 1 (split73_sub02) on gpu0 | gpu0 projected 0.30, ram projected 0.43, est 1843MB/3.5GB | after settle: gpu0=18%/util99% gpu1=17%/util99% | RAM 20% | workers 7
+[04:32:27] launched fold 2 (split73_sub03) on gpu1 | gpu1 projected 0.34, ram projected 0.45, est 1843MB/3.5GB | after settle: gpu0=18%/util100% gpu1=13%/util99% | RAM 19% | workers 7
+[04:32:27] fold 0 (split73_sub01) finished OK on gpu1
+[04:33:00] fold 1 (split73_sub02) finished OK on gpu0
+[04:33:00] fold 2 (split73_sub03) finished OK on gpu1
+[04:33:22] launched fold 3 (split73_sub05) on gpu0 | gpu0 projected 0.27, ram projected 0.35, est 1843MB/3.5GB | after settle: gpu0=11%/util82% gpu1=41%/util100% | RAM 17% | workers 6
+[04:33:34] fold 3 (split73_sub05) finished OK on gpu0
+[04:33:56] launched fold 4 (split73_sub06) on gpu0 | gpu0 projected 0.82, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=42%/util100% gpu1=42%/util100% | RAM 20% | workers 8
+[04:34:21] fold 4 (split73_sub06) finished OK on gpu0
+[04:49:33] launched fold 5 (split73_sub07) on gpu0 | gpu0 projected 0.77, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=55%/util100% gpu1=39%/util100% | RAM 19% | workers 7
+[04:49:38] launched fold 6 (split73_sub08) on gpu1 | gpu1 projected 0.64, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=55%/util100% gpu1=43%/util100% | RAM 20% | workers 8
+[04:50:04] fold 5 (split73_sub07) finished OK on gpu0
+[04:50:04] fold 6 (split73_sub08) finished OK on gpu1
+[04:50:14] launched fold 7 (split73_sub09) on gpu0 | gpu0 projected 0.77, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=54%/util100% gpu1=44%/util100% | RAM 20% | workers 8
+[04:50:44] fold 7 (split73_sub09) finished OK on gpu0
+[04:51:46] launched fold 8 (split73_sub10) on gpu1 | gpu1 projected 0.85, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=47%/util100% gpu1=45%/util100% | RAM 20% | workers 8
+[04:52:22] launched fold 9 (split73_sub11) on gpu1 | gpu1 projected 0.79, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=41%/util100% gpu1=55%/util100% | RAM 20% | workers 8
+[04:52:22] fold 8 (split73_sub10) finished OK on gpu1
+[04:52:38] launched fold 10 (split73_sub12) on gpu0 | gpu0 projected 0.63, ram projected 0.32, est 5996MB/3.5GB | after settle: gpu0=22%/util100% gpu1=55%/util100% | RAM 20% | workers 8
+[04:53:09] fold 9 (split73_sub11) finished OK on gpu1
+[04:53:09] fold 10 (split73_sub12) finished OK on gpu0
+[04:54:15] launched fold 11 (split73_sub13) on gpu1 | gpu1 projected 0.72, ram projected 0.33, est 5996MB/3.5GB | after settle: gpu0=18%/util99% gpu1=50%/util100% | RAM 19% | workers 7
+[04:54:20] launched fold 12 (split73_sub14) on gpu0 | gpu0 projected 0.78, ram projected 0.35, est 5996MB/3.5GB | after settle: gpu0=17%/util100% gpu1=50%/util100% | RAM 19% | workers 7
+[04:54:42] launched fold 13 (split73_sub15) on gpu0 | gpu0 projected 0.66, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=25%/util100% gpu1=48%/util100% | RAM 19% | workers 7
+[04:54:42] fold 11 (split73_sub13) finished OK on gpu1
+[04:54:42] fold 12 (split73_sub14) finished OK on gpu0
+[04:54:48] launched fold 14 (split73_sub16) on gpu1 | gpu1 projected 0.72, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=25%/util100% gpu1=51%/util100% | RAM 20% | workers 8
+[04:55:05] fold 13 (split73_sub15) finished OK on gpu0
+[04:55:29] fold 14 (split73_sub16) finished OK on gpu1
+[05:02:07] launched fold 15 (split73_sub17) on gpu1 | gpu1 projected 0.72, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=53%/util100% gpu1=50%/util100% | RAM 20% | workers 8
+[05:02:35] fold 15 (split73_sub17) finished OK on gpu1
+[05:09:01] launched fold 16 (split73_sub18) on gpu0 | gpu0 projected 0.76, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=54%/util100% gpu1=62%/util100% | RAM 20% | workers 8
+[05:09:23] fold 16 (split73_sub18) finished OK on gpu0
+[05:10:28] launched fold 17 (split73_sub19) on gpu0 | gpu0 projected 0.64, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=13%/util98% gpu1=45%/util100% | RAM 19% | workers 7
+[05:10:40] fold 17 (split73_sub19) finished OK on gpu0
+[05:10:46] launched fold 18 (split73_sub20) on gpu0 | gpu0 projected 0.59, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=22%/util100% gpu1=45%/util100% | RAM 20% | workers 8
+[05:11:02] fold 18 (split73_sub20) finished OK on gpu0
+[05:11:08] launched fold 19 (split73_sub21) on gpu0 | gpu0 projected 0.54, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=17%/util100% gpu1=30%/util100% | RAM 18% | workers 6
+[05:11:14] launched fold 20 (split73_sub22) on gpu0 | gpu0 projected 0.37, ram projected 0.28, est 2686MB/3.5GB | after settle: gpu0=20%/util100% gpu1=24%/util99% | RAM 19% | workers 7
+[05:11:37] launched fold 21 (split73_sub23) on gpu0 | gpu0 projected 0.32, ram projected 0.35, est 2686MB/3.5GB | after settle: gpu0=20%/util100% gpu1=5%/util52% | RAM 14% | workers 4
+[05:11:37] fold 19 (split73_sub21) finished OK on gpu0
+[05:11:37] fold 20 (split73_sub22) finished OK on gpu0
+[05:12:11] launched fold 22 (split73_sub24) on gpu0 | gpu0 projected 0.32, ram projected 0.36, est 2686MB/3.5GB | after settle: gpu0=17%/util99% gpu1=21%/util100% | RAM 17% | workers 6
+[05:12:11] fold 21 (split73_sub23) finished OK on gpu0
+[05:12:23] launched fold 23 (split73_sub25) on gpu1 | gpu1 projected 0.33, ram projected 0.39, est 2686MB/3.5GB | after settle: gpu0=24%/util100% gpu1=11%/util97% | RAM 17% | workers 6
+[05:13:15] fold 22 (split73_sub24) finished OK on gpu0
+[05:13:15] fold 23 (split73_sub25) finished OK on gpu1
+[05:36:30] launched fold 24 (split73_sub26) on gpu1 | gpu1 projected 0.80, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=42%/util100% | RAM 18% | workers 7
+[05:36:57] launched fold 25 (split73_sub27) on gpu1 | gpu1 projected 0.81, ram projected 0.26, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=42%/util100% | RAM 19% | workers 7
+[05:36:57] fold 24 (split73_sub26) finished OK on gpu1
+[05:37:25] fold 25 (split73_sub27) finished OK on gpu1
+[05:38:44] launched fold 26 (split73_sub28) on gpu0 | gpu0 projected 0.79, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=66%/util100% gpu1=48%/util100% | RAM 20% | workers 8
+[05:39:18] fold 26 (split73_sub28) finished OK on gpu0
+[05:43:20] launched fold 27 (split73_sub29) on gpu1 | gpu1 projected 0.67, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=26%/util100% | RAM 18% | workers 7
+[05:43:42] fold 27 (split73_sub29) finished OK on gpu1
+[05:47:26] launched fold 28 (split73_sub30) on gpu1 | gpu1 projected 0.62, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=21%/util99% | RAM 20% | workers 7
+[05:48:07] fold 28 (split73_sub30) finished OK on gpu1
+[05:57:42] launched fold 29 (split73_sub31) on gpu0 | gpu0 projected 0.76, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=54%/util100% gpu1=48%/util100% | RAM 19% | workers 7
+[05:58:23] fold 29 (split73_sub31) finished OK on gpu0
+[05:58:46] launched fold 30 (split73_sub32) on gpu1 | gpu1 projected 0.75, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=56%/util100% gpu1=53%/util100% | RAM 21% | workers 8
+[05:59:17] fold 30 (split73_sub32) finished OK on gpu1
+[05:59:22] all folds processed in 87.5 min; failed=[]
+[05:59:24] aggregated 31 folds: acc 0.6456 ± 0.1802, F1 0.5366, early-stopped 31/31
+[05:59:24] RESULT DAAMEE_EEGNet_split73_valence: acc 0.6456 ± 0.1802 | macroF1 0.5366 | early-stopped 31/31 | report: /mnt/czy-data2/DAAMEE_基线/runs/2026-12-04_04-31-51_DAAMEE_EEGNet_split73_valence/report.md

@@ -1,0 +1,21 @@
+# 复现环境(服务器上是 conda 前缀环境 /mnt/czy-data2/conda_envs/eegbase)
+# 创建:  conda create -p /mnt/czy-data2/conda_envs/eegbase python=3.10 --override-channels -c https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+#        /mnt/czy-data2/conda_envs/eegbase/bin/pip install -r requirements_freeze.txt -i https://pypi.tuna.tsinghua.edu.cn/simple
+name: eegbase
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - torch==2.4.1
+      - numpy==1.26.4
+      - scipy==1.15.3
+      - pandas==2.2.3
+      - matplotlib==3.10.9
+      - scikit-learn==1.3.2
+      - mne==1.12.1
+      - psutil
+      - tqdm
+      - pyyaml
+      - tabulate

@@ -1,0 +1,7 @@
+[05:31:55] fold 1 loso_sub02: train 12096 val 1344 test 448 | train classes [5320, 6776] val [532, 812] test [0, 448] | device cuda:0
+/mnt/czy-data2/conda_envs/eegbase/lib/python3.10/site-packages/torch/nn/modules/conv.py:454: UserWarning: Using padding='same' with even kernel lengths and odd dilation may require a zero-padded copy of the input be created (Triggered internally at ../aten/src/ATen/native/Convolution.cpp:1031.)
+  return F.conv2d(input, weight, bias, self.stride,
+[05:31:56] model eegnet params=2,242
+[05:32:05] ep   1 lr 1.00e-03 | train(run) loss 0.6808 acc 0.562 | train(eval) acc 0.603 | val acc 0.584 f1 0.377 | test acc 0.975 | best 0.584@1 bad 0 *
+[05:32:07] reached max_epochs=3 without early stop (best 0.5841 @ 1) -> may be under-trained
+[05:32:10] DONE loso_sub02: test acc 0.9754 macroF1 0.9876 bacc 0.9754 (majority 1.000) best_epoch 1 stop max_epochs@3 wall 16s

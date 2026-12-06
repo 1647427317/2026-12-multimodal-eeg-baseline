@@ -1,0 +1,34 @@
+{
+  "exp_name": "DAAMEE_DAEST_split73_valence",
+  "protocol": {
+    "name": "split73",
+    "train_ratio": 0.7,
+    "val_ratio_of_train": 0.2
+  },
+  "model": "daest",
+  "n_folds_done": 31,
+  "acc_mean": 0.6270161290322582,
+  "acc_std": 0.1982404218801938,
+  "macro_f1_mean": 0.5353298198731975,
+  "macro_f1_std": 0.2083517329959588,
+  "balanced_acc_mean": 0.5690284178187404,
+  "balanced_acc_std": 0.19363112827900364,
+  "majority_baseline_mean": 0.6919354838709679,
+  "pooled_acc": 0.6307947019867549,
+  "pooled_confusion": [
+    [
+      1121,
+      587
+    ],
+    [
+      974,
+      1546
+    ]
+  ],
+  "early_stopped_folds": 31,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 13,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 41.225806451612904,
+  "total_wall_hours": 0.3221258535650041
+}

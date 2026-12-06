@@ -1,0 +1,14 @@
+# 预处理缓存（体积大，可用 build_cache.py 重新生成）
+cache/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+time,fold_id,gpu,decision,status
+2026-12-05_05-31-48,0,1,"gpu1 projected 0.10, ram projected 0.34, est 1843MB/3.5GB",gpu0=8%/util14% gpu1=5%/util22% | RAM 29% | workers 1
+2026-12-05_05-31-54,1,0,"gpu0 projected 0.15, ram projected 0.39, est 1843MB/3.5GB",gpu0=11%/util19% gpu1=5%/util22% | RAM 30% | workers 2

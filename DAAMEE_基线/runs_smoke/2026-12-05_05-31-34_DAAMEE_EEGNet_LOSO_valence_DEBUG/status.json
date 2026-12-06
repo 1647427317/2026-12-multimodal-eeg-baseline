@@ -1,0 +1,13 @@
+{
+  "time": "2026-12-05_05-32-20",
+  "elapsed_min": 0.6241073528925578,
+  "total_folds": 2,
+  "done": [
+    0,
+    1
+  ],
+  "running": {},
+  "pending": [],
+  "failed": [],
+  "resources": "gpu0=8%/util11% gpu1=2%/util21% | RAM 29% | workers 0"
+}

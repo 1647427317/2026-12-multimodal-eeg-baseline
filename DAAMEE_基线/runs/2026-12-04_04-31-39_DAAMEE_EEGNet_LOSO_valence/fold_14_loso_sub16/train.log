@@ -1,0 +1,15 @@
+[05:00:21] fold 14 loso_sub16: train 12096 val 1344 test 448 | train classes [4844, 7252] val [644, 700] test [280, 168] | device cuda:0
+[05:00:21] model eegnet params=2,242
+[05:00:26] ep   1 lr 1.00e-03 | train(run) loss 0.6704 acc 0.592 | train(eval) acc 0.592 | val acc 0.522 f1 0.346 | test acc 0.379 | best 0.522@1 bad 0 *
+[05:00:37] ep   5 lr 1.00e-03 | train(run) loss 0.5933 acc 0.644 | train(eval) acc 0.654 | val acc 0.583 f1 0.583 | test acc 0.587 | best 0.583@5 bad 0 *
+[05:00:49] ep  10 lr 1.00e-03 | train(run) loss 0.5669 acc 0.669 | train(eval) acc 0.689 | val acc 0.554 f1 0.554 | test acc 0.603 | best 0.583@5 bad 5 
+[05:01:02] ep  15 lr 1.00e-03 | train(run) loss 0.5554 acc 0.684 | train(eval) acc 0.698 | val acc 0.535 f1 0.513 | test acc 0.605 | best 0.583@5 bad 10 
+[05:01:16] ep  20 lr 1.00e-03 | train(run) loss 0.5423 acc 0.693 | train(eval) acc 0.701 | val acc 0.519 f1 0.386 | test acc 0.598 | best 0.583@5 bad 15 
+[05:01:30] ep  25 lr 1.00e-03 | train(run) loss 0.5402 acc 0.692 | train(eval) acc 0.704 | val acc 0.519 f1 0.371 | test acc 0.636 | best 0.583@5 bad 20 
+[05:01:44] ep  30 lr 1.00e-03 | train(run) loss 0.5329 acc 0.701 | train(eval) acc 0.711 | val acc 0.524 f1 0.380 | test acc 0.621 | best 0.583@5 bad 25 
+[05:01:58] ep  35 lr 1.00e-03 | train(run) loss 0.5265 acc 0.705 | train(eval) acc 0.717 | val acc 0.521 f1 0.359 | test acc 0.598 | best 0.583@5 bad 30 
+[05:02:12] ep  40 lr 1.00e-03 | train(run) loss 0.5251 acc 0.708 | train(eval) acc 0.729 | val acc 0.521 f1 0.349 | test acc 0.618 | best 0.583@5 bad 35 
+[05:02:26] ep  45 lr 1.00e-03 | train(run) loss 0.5187 acc 0.714 | train(eval) acc 0.731 | val acc 0.521 f1 0.345 | test acc 0.594 | best 0.583@5 bad 40 
+[05:02:40] ep  50 lr 1.00e-03 | train(run) loss 0.5192 acc 0.711 | train(eval) acc 0.735 | val acc 0.520 f1 0.344 | test acc 0.522 | best 0.583@5 bad 45 
+[05:02:40] EARLY STOP at epoch 50: no val_acc improvement > 0.005 for 10 epochs (best 0.5833 @ 5)
+[05:02:42] DONE loso_sub16: test acc 0.5871 macroF1 0.5839 bacc 0.6030 (majority 0.625) best_epoch 5 stop early_stop@50 wall 140s

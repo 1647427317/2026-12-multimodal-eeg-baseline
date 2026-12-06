@@ -1,0 +1,33 @@
+{
+  "exp_name": "DAAMEE_EEGNet_LOSO_valence",
+  "protocol": {
+    "name": "loso",
+    "val_subjects": 3
+  },
+  "model": "eegnet",
+  "n_folds_done": 31,
+  "acc_mean": 0.5313220046082949,
+  "acc_std": 0.16407842677690962,
+  "macro_f1_mean": 0.45012817695044716,
+  "macro_f1_std": 0.16302264856875792,
+  "balanced_acc_mean": 0.5241312435004832,
+  "balanced_acc_std": 0.10203303620777847,
+  "majority_baseline_mean": 0.6774193548387096,
+  "pooled_acc": 0.5313220046082949,
+  "pooled_confusion": [
+    [
+      2557,
+      3211
+    ],
+    [
+      3298,
+      4822
+    ]
+  ],
+  "early_stopped_folds": 31,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 31,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 14.096774193548388,
+  "total_wall_hours": 1.0085916807916429
+}
