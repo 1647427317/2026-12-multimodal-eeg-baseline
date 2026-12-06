@@ -1,0 +1,3 @@
+[07:12:32] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-21_DAAMEE_DAEST_LOSO_valence
+[07:12:32] experiment DAAMEE_DAEST_LOSO_valence: 31 folds, 11 already done, 20 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-21_DAAMEE_DAEST_LOSO_valence
+[07:12:32] dataset windows valid=13888, classes=['low_valence', 'high_valence']

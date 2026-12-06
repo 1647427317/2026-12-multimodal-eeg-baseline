@@ -1,0 +1,16 @@
+[06:25:29] fold 6 loso_sub08: train 12096 val 1344 test 448 | train classes [4844, 7252] val [644, 700] test [364, 84] | device cuda:0
+[06:25:29] model eegnet params=2,242
+[06:25:34] ep   1 lr 1.00e-03 | train(run) loss 0.6699 acc 0.590 | train(eval) acc 0.599 | val acc 0.525 f1 0.376 | test acc 0.228 | best 0.525@1 bad 0 *
+[06:25:36] ep   2 lr 1.00e-03 | train(run) loss 0.6490 acc 0.603 | train(eval) acc 0.613 | val acc 0.538 f1 0.493 | test acc 0.487 | best 0.538@2 bad 0 *
+[06:25:44] ep   5 lr 1.00e-03 | train(run) loss 0.6269 acc 0.622 | train(eval) acc 0.628 | val acc 0.468 f1 0.408 | test acc 0.708 | best 0.538@2 bad 3 
+[06:25:57] ep  10 lr 1.00e-03 | train(run) loss 0.6079 acc 0.638 | train(eval) acc 0.661 | val acc 0.442 f1 0.414 | test acc 0.801 | best 0.538@2 bad 8 
+[06:26:09] ep  15 lr 1.00e-03 | train(run) loss 0.5799 acc 0.654 | train(eval) acc 0.670 | val acc 0.507 f1 0.436 | test acc 0.810 | best 0.538@2 bad 13 
+[06:26:25] ep  20 lr 1.00e-03 | train(run) loss 0.5616 acc 0.667 | train(eval) acc 0.690 | val acc 0.513 f1 0.425 | test acc 0.806 | best 0.538@2 bad 18 
+[06:26:37] ep  25 lr 1.00e-03 | train(run) loss 0.5563 acc 0.677 | train(eval) acc 0.693 | val acc 0.498 f1 0.416 | test acc 0.808 | best 0.538@2 bad 23 
+[06:26:49] ep  30 lr 1.00e-03 | train(run) loss 0.5475 acc 0.685 | train(eval) acc 0.702 | val acc 0.516 f1 0.402 | test acc 0.808 | best 0.538@2 bad 28 
+[06:26:55] ep  35 lr 1.00e-03 | train(run) loss 0.5435 acc 0.687 | train(eval) acc 0.691 | val acc 0.511 f1 0.423 | test acc 0.808 | best 0.538@2 bad 33 
+[06:27:06] ep  40 lr 1.00e-03 | train(run) loss 0.5410 acc 0.691 | train(eval) acc 0.709 | val acc 0.521 f1 0.403 | test acc 0.808 | best 0.538@2 bad 38 
+[06:27:18] ep  45 lr 1.00e-03 | train(run) loss 0.5344 acc 0.695 | train(eval) acc 0.717 | val acc 0.517 f1 0.422 | test acc 0.812 | best 0.538@2 bad 43 
+[06:27:29] ep  50 lr 1.00e-03 | train(run) loss 0.5287 acc 0.704 | train(eval) acc 0.720 | val acc 0.508 f1 0.418 | test acc 0.812 | best 0.538@2 bad 48 
+[06:27:29] EARLY STOP at epoch 50: no val_acc improvement > 0.005 for 10 epochs (best 0.5379 @ 2)
+[06:27:31] DONE loso_sub08: test acc 0.4866 macroF1 0.4585 bacc 0.5650 (majority 0.812) best_epoch 2 stop early_stop@50 wall 122s

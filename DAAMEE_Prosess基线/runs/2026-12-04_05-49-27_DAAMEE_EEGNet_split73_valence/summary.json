@@ -1,0 +1,35 @@
+{
+  "exp_name": "DAAMEE_EEGNet_split73_valence",
+  "protocol": {
+    "name": "split73",
+    "train_ratio": 0.7,
+    "val_ratio_of_train": 0.2
+  },
+  "model": "eegnet",
+  "n_folds_done": 31,
+  "acc_mean": 0.6382488479262673,
+  "acc_std": 0.1827620045202162,
+  "macro_f1_mean": 0.533512212386119,
+  "macro_f1_std": 0.19680433382685186,
+  "balanced_acc_mean": 0.5690668202764977,
+  "balanced_acc_std": 0.1749751786920872,
+  "majority_baseline_mean": 0.6903225806451615,
+  "pooled_acc": 0.6419110690633869,
+  "pooled_confusion": [
+    [
+      970,
+      766
+    ],
+    [
+      748,
+      1744
+    ]
+  ],
+  "early_stopped_folds": 31,
+  "hit_max_epochs_folds": 0,
+  "underfit_suspect_folds": 15,
+  "underfit_bacc_folds": 10,
+  "still_improving_folds": 0,
+  "mean_best_epoch": 50.58064516129032,
+  "total_wall_hours": 0.1719530987739563
+}

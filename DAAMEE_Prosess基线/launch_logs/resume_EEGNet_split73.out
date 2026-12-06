@@ -1,0 +1,3 @@
+[07:12:40] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-27_DAAMEE_EEGNet_split73_valence
+[07:12:40] experiment DAAMEE_EEGNet_split73_valence: 31 folds, 18 already done, 13 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-27_DAAMEE_EEGNet_split73_valence
+[07:12:40] dataset windows valid=13888, classes=['low_valence', 'high_valence']

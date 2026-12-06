@@ -1,0 +1,69 @@
+[05:49:17] experiment DAAMEE_EEGNet_LOSO_valence: 31 folds, 0 already done, 31 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence
+[05:49:17] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[05:58:13] launched fold 0 (loso_sub01) on gpu0 | gpu0 projected 0.76, ram projected 0.26, est 5996MB/3.5GB | after settle: gpu0=55%/util100% gpu1=49%/util100% | RAM 19% | workers 7
+[05:59:17] launched fold 1 (loso_sub02) on gpu1 | gpu1 projected 0.78, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=56%/util100% gpu1=55%/util100% | RAM 21% | workers 8
+[06:01:15] fold 0 (loso_sub01) finished OK on gpu0
+[06:01:21] launched fold 2 (loso_sub03) on gpu1 | gpu1 projected 0.80, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=54%/util100% gpu1=51%/util100% | RAM 19% | workers 7
+[06:01:54] fold 1 (loso_sub02) finished OK on gpu1
+[06:02:00] launched fold 3 (loso_sub05) on gpu1 | gpu1 projected 0.72, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=72%/util100% gpu1=51%/util100% | RAM 21% | workers 8
+[06:03:49] launched fold 4 (loso_sub06) on gpu1 | gpu1 projected 0.72, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=72%/util100% gpu1=51%/util100% | RAM 20% | workers 8
+[06:03:49] fold 2 (loso_sub03) finished OK on gpu1
+[06:04:28] fold 3 (loso_sub05) finished OK on gpu1
+[06:06:37] fold 4 (loso_sub06) finished OK on gpu1
+[06:12:17] launched fold 5 (loso_sub07) on gpu1 | gpu1 projected 0.68, ram projected 0.32, est 5996MB/3.5GB | after settle: gpu0=43%/util100% gpu1=26%/util100% | RAM 21% | workers 8
+[06:14:48] fold 5 (loso_sub07) finished OK on gpu1
+[06:25:31] launched fold 6 (loso_sub08) on gpu0 | gpu0 projected 0.68, ram projected 0.32, est 5996MB/3.5GB | after settle: gpu0=26%/util100% gpu1=60%/util100% | RAM 20% | workers 8
+[06:26:25] launched fold 7 (loso_sub09) on gpu1 | gpu1 projected 0.84, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=32%/util100% gpu1=56%/util100% | RAM 20% | workers 8
+[06:26:37] launched fold 8 (loso_sub10) on gpu0 | gpu0 projected 0.63, ram projected 0.31, est 5996MB/3.5GB | after settle: gpu0=26%/util100% gpu1=57%/util100% | RAM 20% | workers 8
+[06:27:34] fold 6 (loso_sub08) finished OK on gpu0
+[06:28:53] fold 8 (loso_sub10) finished OK on gpu0
+[06:29:23] fold 7 (loso_sub09) finished OK on gpu1
+[06:29:29] launched fold 9 (loso_sub11) on gpu1 | gpu1 projected 0.77, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=73%/util100% gpu1=56%/util100% | RAM 20% | workers 8
+[06:32:08] fold 9 (loso_sub11) finished OK on gpu1
+[06:33:07] launched fold 10 (loso_sub12) on gpu1 | gpu1 projected 0.82, ram projected 0.30, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=26%/util100% | RAM 20% | workers 8
+[06:33:24] launched fold 11 (loso_sub13) on gpu1 | gpu1 projected 0.66, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=85%/util100% gpu1=26%/util99% | RAM 20% | workers 8
+[06:34:35] fold 10 (loso_sub12) finished OK on gpu1
+[06:34:55] fold 11 (loso_sub13) finished OK on gpu1
+[06:48:33] launched fold 12 (loso_sub14) on gpu0 | gpu0 projected 0.67, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=46%/util100% gpu1=41%/util100% | RAM 20% | workers 7
+[06:50:05] fold 12 (loso_sub14) finished OK on gpu0
+[06:50:11] launched fold 13 (loso_sub15) on gpu0 | gpu0 projected 0.67, ram projected 0.32, est 5996MB/3.5GB | after settle: gpu0=29%/util100% gpu1=42%/util100% | RAM 20% | workers 8
+[06:52:20] fold 13 (loso_sub15) finished OK on gpu0
+[07:08:46] launched fold 14 (loso_sub16) on gpu1 | gpu1 projected 0.67, ram projected 0.21, est 5996MB/3.5GB | after settle: gpu0=64%/util100% gpu1=46%/util100% | RAM 17% | workers 6
+[07:10:11] launched fold 15 (loso_sub17) on gpu0 | gpu0 projected 0.67, ram projected 0.22, est 5996MB/3.5GB | after settle: gpu0=46%/util100% gpu1=45%/util100% | RAM 18% | workers 7
+[07:10:22] launched fold 16 (loso_sub18) on gpu0 | gpu0 projected 0.70, ram projected 0.25, est 5996MB/3.5GB | after settle: gpu0=9%/util86% gpu1=45%/util100% | RAM 16% | workers 6
+[07:10:28] launched fold 17 (loso_sub19) on gpu0 | gpu0 projected 0.73, ram projected 0.28, est 5996MB/3.5GB | after settle: gpu0=16%/util97% gpu1=45%/util100% | RAM 18% | workers 7
+[07:11:52] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence
+[07:11:52] experiment DAAMEE_EEGNet_LOSO_valence: 31 folds, 18 already done, 13 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence
+[07:11:52] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[07:11:58] launched fold 18 (loso_sub20) on gpu0 | gpu0 projected 0.25, ram projected 0.16, est 5996MB/3.5GB | after settle: gpu0=4%/util92% gpu1=40%/util100% | RAM 12% | workers 4
+[07:12:04] launched fold 19 (loso_sub21) on gpu0 | gpu0 projected 0.15, ram projected 0.20, est 1843MB/3.5GB | after settle: gpu0=9%/util96% gpu1=40%/util100% | RAM 13% | workers 5
+[07:12:10] launched fold 20 (loso_sub22) on gpu0 | gpu0 projected 0.23, ram projected 0.25, est 1843MB/3.5GB | after settle: gpu0=16%/util98% gpu1=40%/util100% | RAM 15% | workers 6
+[07:12:16] launched fold 21 (loso_sub23) on gpu0 | gpu0 projected 0.30, ram projected 0.29, est 1843MB/3.5GB | after settle: gpu0=21%/util99% gpu1=40%/util100% | RAM 16% | workers 7
+[07:12:22] launched fold 22 (loso_sub24) on gpu1 | gpu1 projected 0.48, ram projected 0.34, est 1843MB/3.5GB | after settle: gpu0=20%/util99% gpu1=44%/util100% | RAM 18% | workers 8
+[07:13:07] fold 18 (loso_sub20) finished OK on gpu0
+[07:13:07] fold 19 (loso_sub21) finished OK on gpu0
+[07:13:34] fold 20 (loso_sub22) finished OK on gpu0
+[07:13:34] fold 21 (loso_sub23) finished OK on gpu0
+[07:15:12] fold 22 (loso_sub24) finished OK on gpu1
+[07:16:03] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence
+[07:16:03] experiment DAAMEE_EEGNet_LOSO_valence: 31 folds, 23 already done, 8 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence
+[07:16:03] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[07:16:09] launched fold 23 (loso_sub25) on gpu1 | gpu1 projected 0.64, ram projected 0.26, est 5996MB/3.5GB | after settle: gpu0=30%/util99% gpu1=34%/util100% | RAM 13% | workers 5
+[07:16:15] launched fold 24 (loso_sub26) on gpu0 | gpu0 projected 0.37, ram projected 0.24, est 1843MB/3.5GB | after settle: gpu0=34%/util100% gpu1=35%/util100% | RAM 14% | workers 6
+[07:16:20] launched fold 25 (loso_sub27) on gpu1 | gpu1 projected 0.45, ram projected 0.28, est 1843MB/3.5GB | after settle: gpu0=35%/util100% gpu1=38%/util100% | RAM 16% | workers 7
+[07:16:26] launched fold 26 (loso_sub28) on gpu0 | gpu0 projected 0.45, ram projected 0.31, est 1843MB/3.5GB | after settle: gpu0=39%/util100% gpu1=40%/util100% | RAM 18% | workers 8
+[07:17:34] launched fold 27 (loso_sub29) on gpu1 | gpu1 projected 0.26, ram projected 0.22, est 1843MB/3.5GB | after settle: gpu0=40%/util100% gpu1=15%/util90% | RAM 15% | workers 6
+[07:17:34] fold 23 (loso_sub25) finished OK on gpu1
+[07:17:34] fold 25 (loso_sub27) finished OK on gpu1
+[07:17:40] launched fold 28 (loso_sub30) on gpu1 | gpu1 projected 0.26, ram projected 0.24, est 1843MB/3.5GB | after settle: gpu0=40%/util100% gpu1=19%/util100% | RAM 16% | workers 7
+[07:18:03] fold 24 (loso_sub26) finished OK on gpu0
+[07:18:09] launched fold 29 (loso_sub31) on gpu0 | gpu0 projected 0.34, ram projected 0.30, est 1843MB/3.5GB | after settle: gpu0=30%/util100% gpu1=18%/util99% | RAM 15% | workers 6
+[07:18:14] launched fold 30 (loso_sub32) on gpu1 | gpu1 projected 0.28, ram projected 0.27, est 1843MB/3.5GB | after settle: gpu0=26%/util99% gpu1=22%/util98% | RAM 15% | workers 6
+[07:18:15] fold 26 (loso_sub28) finished OK on gpu0
+[07:18:50] fold 27 (loso_sub29) finished OK on gpu1
+[07:18:55] fold 28 (loso_sub30) finished OK on gpu1
+[07:19:36] fold 30 (loso_sub32) finished OK on gpu1
+[07:19:47] fold 29 (loso_sub31) finished OK on gpu0
+[07:19:52] all folds processed in 3.8 min; failed=[]
+[07:19:53] aggregated 31 folds: acc 0.5391 ± 0.1917, F1 0.4580, early-stopped 31/31
+[07:19:53] RESULT DAAMEE_EEGNet_LOSO_valence: acc 0.5391 ± 0.1917 | macroF1 0.4580 | early-stopped 31/31 | report: /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-15_DAAMEE_EEGNet_LOSO_valence/report.md

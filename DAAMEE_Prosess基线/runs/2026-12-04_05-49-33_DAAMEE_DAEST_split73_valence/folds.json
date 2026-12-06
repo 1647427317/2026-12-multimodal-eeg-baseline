@@ -1,0 +1,722 @@
+[
+  {
+    "fold_id": 0,
+    "name": "split73_sub01",
+    "n_train": 280,
+    "n_val": 56,
+    "n_test": 112,
+    "info": {
+      "test_subject": 1,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 1,
+    "name": "split73_sub02",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 2,
+      "per_class_trials": {
+        "1": {
+          "n_trials": 16,
+          "train": 9,
+          "val": 2,
+          "test": 5
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 2,
+    "name": "split73_sub03",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 3,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        },
+        "1": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 3,
+    "name": "split73_sub05",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 5,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 4,
+    "name": "split73_sub06",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 6,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 5,
+    "name": "split73_sub07",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 7,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 6,
+    "name": "split73_sub08",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 8,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 13,
+          "train": 7,
+          "val": 2,
+          "test": 4
+        },
+        "1": {
+          "n_trials": 3,
+          "train": 2,
+          "val": 0,
+          "test": 1
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 7,
+    "name": "split73_sub09",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 9,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 8,
+    "name": "split73_sub10",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 10,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 9,
+    "name": "split73_sub11",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 11,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        },
+        "1": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 10,
+    "name": "split73_sub12",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 12,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 11,
+    "name": "split73_sub13",
+    "n_train": 280,
+    "n_val": 56,
+    "n_test": 112,
+    "info": {
+      "test_subject": 13,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 12,
+    "name": "split73_sub14",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 14,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 13,
+    "name": "split73_sub15",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 15,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 14,
+    "name": "split73_sub16",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 16,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 15,
+    "name": "split73_sub17",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 17,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 16,
+    "name": "split73_sub18",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 18,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        },
+        "1": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 17,
+    "name": "split73_sub19",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 19,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 18,
+    "name": "split73_sub20",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 20,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 19,
+    "name": "split73_sub21",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 21,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 20,
+    "name": "split73_sub22",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 22,
+      "per_class_trials": {
+        "1": {
+          "n_trials": 16,
+          "train": 9,
+          "val": 2,
+          "test": 5
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 21,
+    "name": "split73_sub23",
+    "n_train": 280,
+    "n_val": 56,
+    "n_test": 112,
+    "info": {
+      "test_subject": 23,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 22,
+    "name": "split73_sub24",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 24,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        },
+        "1": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 23,
+    "name": "split73_sub25",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 25,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        },
+        "1": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 24,
+    "name": "split73_sub26",
+    "n_train": 280,
+    "n_val": 56,
+    "n_test": 112,
+    "info": {
+      "test_subject": 26,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 8,
+          "train": 5,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 25,
+    "name": "split73_sub27",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 27,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 10,
+          "train": 6,
+          "val": 1,
+          "test": 3
+        },
+        "1": {
+          "n_trials": 6,
+          "train": 3,
+          "val": 1,
+          "test": 2
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 26,
+    "name": "split73_sub28",
+    "n_train": 224,
+    "n_val": 84,
+    "n_test": 140,
+    "info": {
+      "test_subject": 28,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 4,
+          "train": 2,
+          "val": 1,
+          "test": 1
+        },
+        "1": {
+          "n_trials": 12,
+          "train": 6,
+          "val": 2,
+          "test": 4
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 27,
+    "name": "split73_sub29",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 29,
+      "per_class_trials": {
+        "1": {
+          "n_trials": 16,
+          "train": 9,
+          "val": 2,
+          "test": 5
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 28,
+    "name": "split73_sub30",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 30,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 7,
+          "train": 4,
+          "val": 1,
+          "test": 2
+        },
+        "1": {
+          "n_trials": 9,
+          "train": 5,
+          "val": 1,
+          "test": 3
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 29,
+    "name": "split73_sub31",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 31,
+      "per_class_trials": {
+        "1": {
+          "n_trials": 16,
+          "train": 9,
+          "val": 2,
+          "test": 5
+        }
+      }
+    }
+  },
+  {
+    "fold_id": 30,
+    "name": "split73_sub32",
+    "n_train": 252,
+    "n_val": 56,
+    "n_test": 140,
+    "info": {
+      "test_subject": 32,
+      "per_class_trials": {
+        "0": {
+          "n_trials": 3,
+          "train": 2,
+          "val": 0,
+          "test": 1
+        },
+        "1": {
+          "n_trials": 13,
+          "train": 7,
+          "val": 2,
+          "test": 4
+        }
+      }
+    }
+  }
+]

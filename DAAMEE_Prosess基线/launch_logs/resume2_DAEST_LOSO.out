@@ -1,0 +1,4 @@
+[07:16:10] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-21_DAAMEE_DAEST_LOSO_valence
+[07:16:10] experiment DAAMEE_DAEST_LOSO_valence: 31 folds, 13 already done, 18 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-21_DAAMEE_DAEST_LOSO_valence
+[07:16:10] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[07:22:21] launched fold 13 (loso_sub15) on gpu0 | gpu0 projected 0.72, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=47%/util100% gpu1=48%/util100% | RAM 14% | workers 6

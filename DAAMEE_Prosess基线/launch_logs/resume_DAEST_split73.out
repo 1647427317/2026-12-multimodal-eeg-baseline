@@ -1,0 +1,6 @@
+[07:12:48] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-33_DAAMEE_DAEST_split73_valence
+[07:12:48] experiment DAAMEE_DAEST_split73_valence: 31 folds, 13 already done, 18 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-33_DAAMEE_DAEST_split73_valence
+[07:12:48] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[07:13:19] launched fold 13 (split73_sub15) on gpu0 | gpu0 projected 0.78, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=27%/util100% gpu1=45%/util100% | RAM 18% | workers 8
+[07:13:44] fold 13 (split73_sub15) finished OK on gpu0
+[07:15:35] launched fold 14 (split73_sub16) on gpu0 | gpu0 projected 0.71, ram projected 0.24, est 5996MB/3.5GB | after settle: gpu0=43%/util100% gpu1=49%/util100% | RAM 18% | workers 8

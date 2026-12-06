@@ -1,0 +1,32 @@
+[07:16:17] RESUME run /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-27_DAAMEE_EEGNet_split73_valence
+[07:16:17] experiment DAAMEE_EEGNet_split73_valence: 31 folds, 18 already done, 13 to run; run_dir=/mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-27_DAAMEE_EEGNet_split73_valence
+[07:16:17] dataset windows valid=13888, classes=['low_valence', 'high_valence']
+[07:18:20] launched fold 18 (split73_sub20) on gpu0 | gpu0 projected 0.70, ram projected 0.27, est 5996MB/3.5GB | after settle: gpu0=29%/util100% gpu1=15%/util97% | RAM 15% | workers 6
+[07:18:40] fold 18 (split73_sub20) finished OK on gpu0
+[07:19:13] launched fold 19 (split73_sub21) on gpu0 | gpu0 projected 0.75, ram projected 0.35, est 5996MB/3.5GB | after settle: gpu0=35%/util100% gpu1=22%/util99% | RAM 16% | workers 7
+[07:19:19] launched fold 20 (split73_sub22) on gpu1 | gpu1 projected 0.32, ram projected 0.35, est 1843MB/3.5GB | after settle: gpu0=29%/util100% gpu1=33%/util100% | RAM 16% | workers 7
+[07:19:25] launched fold 21 (split73_sub23) on gpu0 | gpu0 projected 0.41, ram projected 0.35, est 1843MB/3.5GB | after settle: gpu0=32%/util100% gpu1=34%/util100% | RAM 18% | workers 8
+[07:19:30] fold 19 (split73_sub21) finished OK on gpu0
+[07:19:36] launched fold 22 (split73_sub24) on gpu0 | gpu0 projected 0.41, ram projected 0.33, est 1843MB/3.5GB | after settle: gpu0=32%/util100% gpu1=24%/util93% | RAM 15% | workers 6
+[07:19:42] launched fold 23 (split73_sub25) on gpu1 | gpu1 projected 0.36, ram projected 0.31, est 1843MB/3.5GB | after settle: gpu0=29%/util100% gpu1=24%/util100% | RAM 13% | workers 5
+[07:19:42] fold 20 (split73_sub22) finished OK on gpu1
+[07:19:42] fold 21 (split73_sub23) finished OK on gpu0
+[07:19:53] launched fold 24 (split73_sub26) on gpu0 | gpu0 projected 0.36, ram projected 0.28, est 1843MB/3.5GB | after settle: gpu0=24%/util99% gpu1=33%/util100% | RAM 13% | workers 5
+[07:19:54] fold 22 (split73_sub24) finished OK on gpu0
+[07:20:11] launched fold 25 (split73_sub27) on gpu0 | gpu0 projected 0.45, ram projected 0.32, est 1843MB/3.5GB | after settle: gpu0=58%/util100% gpu1=38%/util100% | RAM 16% | workers 7
+[07:20:11] fold 23 (split73_sub25) finished OK on gpu1
+[07:20:17] launched fold 26 (split73_sub28) on gpu1 | gpu1 projected 0.48, ram projected 0.37, est 1843MB/3.5GB | after settle: gpu0=36%/util100% gpu1=51%/util100% | RAM 16% | workers 7
+[07:20:17] fold 24 (split73_sub26) finished OK on gpu0
+[07:20:23] launched fold 27 (split73_sub29) on gpu0 | gpu0 projected 0.48, ram projected 0.37, est 1843MB/3.5GB | after settle: gpu0=38%/util100% gpu1=50%/util100% | RAM 18% | workers 8
+[07:20:36] fold 25 (split73_sub27) finished OK on gpu0
+[07:20:47] launched fold 28 (split73_sub30) on gpu1 | gpu1 projected 0.55, ram projected 0.29, est 1843MB/3.5GB | after settle: gpu0=47%/util100% gpu1=50%/util100% | RAM 16% | workers 7
+[07:20:48] fold 26 (split73_sub28) finished OK on gpu1
+[07:20:48] fold 27 (split73_sub29) finished OK on gpu0
+[07:20:53] launched fold 29 (split73_sub31) on gpu0 | gpu0 projected 0.58, ram projected 0.29, est 1843MB/3.5GB | after settle: gpu0=50%/util100% gpu1=45%/util100% | RAM 16% | workers 7
+[07:20:59] launched fold 30 (split73_sub32) on gpu1 | gpu1 projected 0.58, ram projected 0.32, est 1843MB/3.5GB | after settle: gpu0=50%/util100% gpu1=48%/util100% | RAM 18% | workers 8
+[07:21:15] fold 28 (split73_sub30) finished OK on gpu1
+[07:21:20] fold 29 (split73_sub31) finished OK on gpu0
+[07:21:25] fold 30 (split73_sub32) finished OK on gpu1
+[07:21:30] all folds processed in 5.2 min; failed=[]
+[07:21:32] aggregated 31 folds: acc 0.6382 ± 0.1828, F1 0.5335, early-stopped 31/31
+[07:21:32] RESULT DAAMEE_EEGNet_split73_valence: acc 0.6382 ± 0.1828 | macroF1 0.5335 | early-stopped 31/31 | report: /mnt/czy-data2/DAAMEE_Prosess基线/runs/2026-12-04_05-49-27_DAAMEE_EEGNet_split73_valence/report.md
